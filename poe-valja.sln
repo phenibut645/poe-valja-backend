@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "poe-valja", "poe-valja.csproj", "{FE011B9F-4579-484F-879A-F06F64D075AB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FE011B9F-4579-484F-879A-F06F64D075AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE011B9F-4579-484F-879A-F06F64D075AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE011B9F-4579-484F-879A-F06F64D075AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE011B9F-4579-484F-879A-F06F64D075AB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BF5FF1DB-2E52-4A12-88B3-DC33BE2754EB}
+	EndGlobalSection
+EndGlobal

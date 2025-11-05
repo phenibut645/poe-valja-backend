@@ -1,0 +1,6 @@
+@poe_valja_HostAddress = http://localhost:5077
+
+GET {{poe_valja_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
